@@ -1,53 +1,72 @@
-# Zonix AI
+<h1 align="center">Zonix AI</h1>
 
-**AI video script generator and voiceover studio for TikTok, YouTube Shorts, and Instagram Reels.**
+<p align="center">
+  <strong>AI video script generator and voiceover studio</strong><br>
+  Go from a video idea to a script you can record for TikTok, YouTube Shorts, or Instagram Reels.
+</p>
 
-Turn a topic into opening lines, a timed script, and a post caption. Refine the draft, rehearse it in Teleprompter, or generate narration in Voice Studio.
+<p align="center">
+  <a href="https://go.zonix.dev/"><strong>Explore Zonix AI ↗</strong></a>
+  &nbsp;·&nbsp; <a href="https://zonix.dev/">Visit zonix.dev ↗</a>
+  &nbsp;·&nbsp; <a href="#from-idea-to-recording">Workflow</a>
+  &nbsp;·&nbsp; <a href="#inside-the-studio">Screenshots</a>
+</p>
 
-[**Explore Zonix AI**](https://go.zonix.dev/) · [**Go to Zonix**](https://zonix.dev/) · [See the workflow](#from-idea-to-recording)
+<p align="center">
+  <a href="https://go.zonix.dev/">
+    <img src="assets/showcase-cover.webp" width="860" alt="Zonix Creator Engine with controls for choosing the platform, tone, and length of a video script">
+  </a>
+</p>
 
-[![Zonix AI landing page introducing the short-form video scripting workflow](assets/landing-preview.webp)](https://go.zonix.dev/)
+## Tour the Zonix AI landing page
 
-<details>
-<summary>Watch the full landing page scroll</summary>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/landing-preview.webp">
+    <img src="assets/landing-scroll.gif" width="720" alt="Zonix AI landing page tour showing the scripting workflow, Voice Studio, Shredder, and the footer">
+  </picture>
+</p>
 
-![Animated scroll from the Zonix AI homepage hero through the scripting workflow, Voice Studio, Shredder, and the footer](assets/landing-scroll.gif)
-
-</details>
+<p align="center"><sub>14-second tour · <a href="assets/landing-preview.webp">View the still image</a> · <a href="https://go.zonix.dev/">Explore the live site</a></sub></p>
 
 ## From idea to recording
 
-1. **Draft in Creator Engine.** Choose a platform, tone, and duration. Start with a topic or load a template. Script Builder returns opening options, spoken lines with timestamps, and a caption.
-2. **Refine the opening in Hook Lab.** Paste the first line to review its clarity and pacing and compare suggested alternatives. In Script Builder, you can also revise selected sentences in place.
-3. **Rehearse or generate narration.** Use Teleprompter to read the script at your own pace. In Voice Studio, open a saved script or paste your own narration, choose a voice, and download the audio as MP3 or WAV.
-4. **Hand off the draft.** Copy the spoken lines or the editor brief, or share the script as a PDF or text file.
+1. **Write the script.** Give Creator Engine a topic, then choose your platform, tone, and duration. Get opening options, a timed spoken draft, and a caption.
+2. **Sharpen the first line.** Use Hook Lab to compare openings and review their pacing. In the script editor, you can rewrite selected sentences while keeping the rest of the draft.
+3. **Get ready to record.** Rehearse at your own pace in Teleprompter, or open a saved draft in Voice Studio, choose a voice, and download the narration as MP3 or WAV.
+4. **Hand off the draft.** Copy the spoken lines or the editor brief. Share the full script as a PDF or text file.
 
-### Example brief
+### Try it with a 30-second YouTube Short
 
-> Explain how to fix flat webcam lighting with a desk lamp in a 30-second YouTube Short.
+> **Example brief:** Show how moving a desk lamp can improve flat webcam lighting.
 
-An opening to test in Hook Lab is “Before you buy a new camera, move your desk lamp.” In Creator Engine, ask for three beats that show the original setup, the new lamp position, and a side-by-side comparison. Rehearse the spoken copy or turn it into a voiceover.
+| Time | Sample spoken line | What to show |
+| --- | --- | --- |
+| 0:00–0:04 | “Before you buy a new camera, move your desk lamp.” | Open on the original webcam shot. |
+| 0:04–0:16 | “Slide the lamp to one side and angle it back toward your face.” | Show the new lamp position. |
+| 0:16–0:30 | “Now compare the two shots. Same camera, different light.” | Cut between the before and after shots. |
 
-## Find clips in a longer YouTube video
+**Also working from existing footage?** Shredder reads the captions of a public YouTube video and suggests moments to turn into short clips. Review each suggestion's timestamps, transcript excerpt, and proposed on-screen hook before cutting the original footage.
 
-**Shredder** reads captions from a public YouTube video and suggests moments that can stand alone as shorts. Use the start and end times, transcript excerpt, and suggested on-screen hook to review each moment in the original video and decide where to cut.
+## Inside the studio
 
-## Product screenshots
+Click any screenshot to view it at full size.
 
-| Create a script | Refine the opening |
-| --- | --- |
-| ![Creator Engine with controls for the video format, platform, tone, and duration](assets/creator-engine.webp) | ![Hook Lab with an opening-line editor, starter hooks, and a three-second checklist](assets/hook-lab.webp) |
+| Creator Engine | Hook Lab |
+| :--- | :--- |
+| [![Creator Engine showing script settings and suggested blueprints](assets/creator-engine.webp)](assets/creator-engine.webp) | [![Hook Lab showing an opening-line editor, starter hooks, and a pacing checklist](assets/hook-lab.webp)](assets/hook-lab.webp) |
+| Set up the script brief for your platform. | Get feedback on an opener and compare alternatives. |
 
-| Generate a voiceover | Find clips in a transcript |
-| --- | --- |
-| ![Voice Studio with a narration editor, voice settings, and sample audio playback](assets/voice-studio.webp) | ![Shredder with the YouTube URL field and steps for choosing captions and getting a clip sheet](assets/shredder.webp) |
+| Voice Studio | Shredder |
+| :--- | :--- |
+| [![Voice Studio showing a narration editor, voice settings, and sample audio playback](assets/voice-studio.webp)](assets/voice-studio.webp) | [![Shredder showing the YouTube link field and the steps for choosing a caption track](assets/shredder.webp)](assets/shredder.webp) |
+| Preview a voice and play back a generated take. | Find excerpts in a longer captioned video. |
 
-| Save your ideas | Start from a template |
-| --- | --- |
-| ![Ideas library with a new-idea input and platform filters](assets/ideas.webp) | ![Templates library displaying a product review blueprint and its prompt](assets/templates.webp) |
-
-See a complete script example, hear a sample voiceover, and explore the live product on the [Zonix AI website](https://go.zonix.dev/).
+| Ideas | Templates |
+| :--- | :--- |
+| [![Ideas library with an input for a new video concept and platform filters](assets/ideas.webp)](assets/ideas.webp) | [![Templates library showing a product review blueprint and its prompt](assets/templates.webp)](assets/templates.webp) |
+| Save rough ideas and hooks before scripting. | Start from a blueprint with a prefilled brief. |
 
 ---
 
-This repository is a public product showcase.
+<p align="center"><strong><a href="https://go.zonix.dev/">See a complete script and hear a sample voiceover ↗</a></strong><br><sub>Zonix AI · Public product showcase</sub></p>
