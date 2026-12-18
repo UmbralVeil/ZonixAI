@@ -1,107 +1,115 @@
-<h1 align="center">Zonix AI</h1>
+<div align="center">
 
-<p align="center">
-  <strong>AI video script generator and voiceover studio</strong><br>
-  Go from a video idea to a script you can record for TikTok, YouTube Shorts, or Instagram Reels.
-</p>
+# Zonix AI
 
-<p align="center">
-  <a href="https://go.zonix.dev/"><strong>Explore Zonix AI ↗</strong></a>
-  &nbsp;·&nbsp; <a href="https://zonix.dev/">Visit zonix.dev ↗</a>
-  &nbsp;·&nbsp; <a href="#from-idea-to-recording">Workflow</a>
-  &nbsp;·&nbsp; <a href="#inside-the-studio">Screenshots</a>
-</p>
+### From your first idea to your final take.
 
-<p align="center">
-  <a href="https://go.zonix.dev/">
-    <img src="assets/showcase-cover.webp" width="860" alt="Zonix Creator Engine with controls for choosing the platform, tone, and length of a video script">
+An AI-powered creative studio for writing, refining and producing<br>
+short-form content for **YouTube Shorts, TikTok and Instagram Reels**.
+
+<a href="https://zonix.dev/?auth=signup"><img alt="Start free" src="https://img.shields.io/badge/Start%20free-24292f?style=for-the-badge&logoColor=white"></a>
+<a href="https://youtu.be/RDRUH66htkM?si=FrUsnVn33LupN9h8"><img alt="Watch the introduction on YouTube" src="https://img.shields.io/badge/Watch%20intro-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+
+[Explore Zonix](https://go.zonix.dev/) · [Workflow](#workflow) · [Inside the studio](#inside-the-studio) · [Pricing](https://go.zonix.dev/pricing)
+
+<a href="https://go.zonix.dev/"><img src="assets/showcase-cover.webp" width="900" alt="Zonix AI workspace showing the Creator Engine and script settings"></a>
+
+</div>
+
+## Introducing Zonix AI
+
+<div align="center">
+  <a href="https://youtu.be/RDRUH66htkM?si=FrUsnVn33LupN9h8">
+    <img src="https://i.ytimg.com/vi/RDRUH66htkM/hqdefault.jpg" width="640" alt="Introducing Zonix AI — watch on YouTube">
   </a>
-</p>
+  <br>
+  <a href="https://youtu.be/RDRUH66htkM?si=FrUsnVn33LupN9h8"><strong>▶ Watch Introducing Zonix AI on YouTube</strong></a>
+  <br>
+  <sub><a href="assets/landing-scroll.gif">Animated website tour</a> · <a href="assets/landing-preview.webp">View the landing page preview</a></sub>
+</div>
 
-## Tour the Zonix AI landing page
+## Workflow
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/landing-preview.webp">
-    <img src="assets/landing-scroll.gif" width="720" alt="Zonix AI landing page tour showing the scripting workflow, Voice Studio, Shredder, and the footer">
-  </picture>
-</p>
+From a rough concept to a recording-ready draft, without juggling separate tools.
 
-<p align="center"><sub>14-second tour · <a href="assets/landing-preview.webp">View the still image</a> · <a href="https://go.zonix.dev/">Explore the live site</a></sub></p>
+| Plan | Write | Refine | Record |
+| :--- | :--- | :--- | :--- |
+| Save concepts and pick a template. | Generate hooks, timed spoken lines and filming cues. | Check pacing, rewrite lines and prepare shots. | Rehearse on camera or export AI narration and captions. |
 
-## From idea to recording
-
-1. **Write the script.** Give Creator Engine a topic, then choose your platform, tone, and duration. Get opening options, a timed spoken draft, and a caption.
-2. **Sharpen the first line.** Use Hook Lab to compare openings and review their pacing. In the script editor, you can rewrite selected sentences while keeping the rest of the draft.
-3. **Get ready to record.** Rehearse at your own pace in Teleprompter, or open a saved draft in Voice Studio, choose a voice, and download the narration as MP3 or WAV.
-4. **Hand off the draft.** Copy the spoken lines or the editor brief. Share the full script as a PDF or text file.
-
-### Example script: A 60-second gadget review
-
-**Target audience:** tech buyers and gadget enthusiasts\
-**Key angle:** exposing the hidden flaw in a trending product
-
-#### Hook options
-
-**Opening**
-
-> People online praise this gadget for its sleek metal look and fast setup speed right out of the box, but let us look closer at the actual build quality today.
-
-*Action:* Unbox the device on a plain wooden table, lift the lid slowly, and point to the outer metal casing in bright light.
-
-**Comparison**
-
-> Everyone loves this viral device for quick setup, but you need to see how it fails under real desk use before spending your cash.
-
-*Action:* Hold up the device next to a standard keyboard, tap the main port, and shake your head.
-
-#### Script and filming direction
-
-**0:00–0:10**\
-People online praise this gadget for its sleek metal look and fast setup speed right out of the box, but let us look closer at the actual build quality today.\
-*Action:* Unbox the device on a plain wooden table, lift the lid slowly, and point to the outer metal casing in bright light.
-
-**0:10–0:20**\
-The main feature everyone talks about is the seamless wireless pairing process that takes less than one minute during your very first test run in the room.\
-*Action:* Press the top power button, watch the LED light flash blue, and tap the screen of a nearby smartphone showing the pairing menu.
-
-**0:20–0:30**\
-Now let us check the hidden flaw that nobody mentions in those glowing reviews, specifically regarding how the charging port gets loose after just a few days.\
-*Action:* Rotate the unit around to show the back panel, plug in the small white cable, and wiggle the connector side to side.
-
-**0:30–0:40**\
-In real world use at a coffee shop or home desk, that loose connection means the power drops out whenever you move the device even a tiny bit.\
-*Action:* Set the gadget down on a notepad, nudge it with one finger, and point at the blinking power light turning off instantly.
-
-**0:40–0:50**\
-Considering the steep price tag of one hundred fifty dollars, you have to decide if dealing with this drop out issue is worth your hard earned cash.\
-*Action:* Hold up the price tag sticker facing the camera, tap the printed numbers twice, and shrug your shoulders slowly.
-
-**0:50–1:00**\
-Test this port connection yourself before you buy, and watch closely to see if the charging light stays steady when you shift the unit around.\
-*Action:* Plug the cable in one more time, press gently on the plug, and look directly into the camera lens without speaking.
-
-**Also working from existing footage?** Shredder reads the captions of a public YouTube video and suggests moments to turn into short clips. Review each suggestion's timestamps, transcript excerpt, and proposed on-screen hook before cutting the original footage.
+**Export-ready:** Scripts as `PDF` / `TXT` · Audio as `MP3` / `WAV` · Timed subtitles as `SRT` / `VTT`.
 
 ## Inside the studio
 
-Click any screenshot to view it at full size.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://go.zonix.dev/tools/script-builder.html">Creator Engine ↗</a></h3>
+      <a href="assets/creator-engine.webp"><img src="assets/creator-engine.webp" width="440" alt="Creator Engine script builder with platform, tone and length settings"></a>
+      <p>Turn a brief into timed scripts, hook variations, visual cues and captions. Refine individual sentences, track versions and organize your shots.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://go.zonix.dev/tools/hook-lab.html">Hook Lab ↗</a></h3>
+      <a href="assets/hook-lab.webp"><img src="assets/hook-lab.webp" width="440" alt="Hook Lab with opener analysis and alternative hooks"></a>
+      <p>Give the first three seconds more impact. Analyze your opening, check delivery speed and compare five creative angles.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://go.zonix.dev/tools/voice-studio.html">Voice Studio ↗</a></h3>
+      <a href="assets/voice-studio.webp"><img src="assets/voice-studio.webp" width="440" alt="Voice Studio narration editor, model selection and audio playback"></a>
+      <p>Create multilingual voiceovers with Deepgram Flux TTS, Aura-1 and Aura-2. Preview voices, adjust delivery and download audio with synced subtitles.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://go.zonix.dev/tools/teleprompter.html">Teleprompter ↗</a></h3>
+      <a href="https://go.zonix.dev/product/teleprompter-script.webp"><img src="https://go.zonix.dev/product/teleprompter-script.webp" width="440" alt="Teleprompter with animated lyrics-style highlighting, mirror and camera controls"></a>
+      <p>Read naturally with lyrics-style highlighting, adjustable pace, mirror modes and a local camera preview.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://go.zonix.dev/tools/shredder.html">Shredder ↗</a></h3>
+      <a href="assets/shredder.webp"><img src="assets/shredder.webp" width="440" alt="Shredder workspace for analyzing YouTube captions and suggesting short clips"></a>
+      <p>Find short-form moments in captioned YouTube videos, complete with timestamps, transcript excerpts and suggested on-screen hooks.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Ideas &amp; Templates</h3>
+      <a href="assets/ideas.webp"><img src="assets/ideas.webp" width="440" alt="Zonix Ideas library for organizing video concepts"></a>
+      <p>Keep your ideas in one place, reuse your favorite formats and start your next script from a <a href="assets/templates.webp">ready-made template</a>.</p>
+    </td>
+  </tr>
+</table>
 
-| Creator Engine | Hook Lab |
-| :--- | :--- |
-| [![Creator Engine showing script settings and suggested blueprints](assets/creator-engine.webp)](assets/creator-engine.webp) | [![Hook Lab showing an opening-line editor, starter hooks, and a pacing checklist](assets/hook-lab.webp)](assets/hook-lab.webp) |
-| Set up the script brief for your platform. | Get feedback on an opener and compare alternatives. |
+## A glimpse of the output
 
-| Voice Studio | Shredder |
-| :--- | :--- |
-| [![Voice Studio showing a narration editor, voice settings, and sample audio playback](assets/voice-studio.webp)](assets/voice-studio.webp) | [![Shredder showing the YouTube link field and the steps for choosing a caption track](assets/shredder.webp)](assets/shredder.webp) |
-| Preview a voice and play back a generated take. | Find excerpts in a longer captioned video. |
+<details>
+<summary><strong>Example: 60-second gadget review</strong> — expand to see a script structure</summary>
 
-| Ideas | Templates |
-| :--- | :--- |
-| [![Ideas library with an input for a new video concept and platform filters](assets/ideas.webp)](assets/ideas.webp) | [![Templates library showing a product review blueprint and its prompt](assets/templates.webp)](assets/templates.webp) |
-| Save rough ideas and hooks before scripting. | Start from a blueprint with a prefilled brief. |
+<br>
 
----
+**Audience:** Tech buyers & gadget enthusiasts  
+**Angle:** Test a trending product beyond its first impressions.
 
-<p align="center"><strong><a href="https://go.zonix.dev/">See a complete script and hear a sample voiceover ↗</a></strong><br><sub>Zonix AI · Public product showcase</sub></p>
+| Time | Spoken direction | Shot |
+| :--- | :--- | :--- |
+| 0:00–0:10 | Introduce the product and create curiosity. | Unbox it on camera. |
+| 0:10–0:20 | Test the main advertised feature. | Show the setup and controls. |
+| 0:20–0:40 | Demonstrate a potential weakness. | Capture a close-up of the real-world test. |
+| 0:40–1:00 | Explain who it is for and give a verdict. | Return to camera with a clear recommendation. |
+
+<sub>An illustrative preview of the timed beats, visual directions and editorial structure available in Creator Engine.</sub>
+
+</details>
+
+## Get started
+
+Start creating in your browser for free, then explore [plans and credit allowances](https://go.zonix.dev/pricing) as your workflow grows.
+
+<div align="center">
+
+<a href="https://zonix.dev/?auth=signup"><img alt="Create with Zonix AI" src="https://img.shields.io/badge/Create%20with%20Zonix%20AI-24292f?style=for-the-badge"></a>
+
+[Website](https://go.zonix.dev/) · [Log in](https://zonix.dev/?auth=login) · [Product introduction](https://youtu.be/RDRUH66htkM?si=FrUsnVn33LupN9h8)
+
+<sub>Zonix AI · Official product showcase</sub>
+
+</div>
